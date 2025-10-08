@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "rf4i2NGYaQc=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\paula\\Desktop\\USA\\SurveyOfLanguages\\GameOfLifeF\\GameOfLifeFS\\GameOfLifeFS.fsproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\paula\\.nuget\\packages\\fsharp.core\\9.0.303\\fsharp.core.9.0.303.nupkg.sha512"
+  ],
+  "logs": []
+}
